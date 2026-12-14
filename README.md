@@ -7,8 +7,10 @@ BD 알림봇(슬랙) 메시지 프로필 사진을 보관하는 **공개** 저�
 
 | 파일 | 쓰는 곳 |
 |---|---|
-| `profiles/instant-bell.png` | 상시 알림 메시지 프로필 |
-| `profiles/briefing-sun.png` | 아침 브리핑 메시지 프로필 |
+| `profiles/instant-bell-yellow.png` | 상시 알림 메시지 프로필 (사용 중, 노란 배경) |
+| `profiles/briefing-sun-yellow.png` | 아침 브리핑 메시지 프로필 (사용 중, 노란 배경) |
+| `profiles/instant-bell.png` | 상시 알림 이전 버전 (검정 배경) |
+| `profiles/briefing-sun.png` | 아침 브리핑 이전 버전 (검정 배경) |
 | `profiles/app-bd.png` | 앱 아이콘 후보 (BD 말풍선) |
 | `profiles/app-ultron.png` | 앱 아이콘 후보 (울트론, 레이더) |
 
