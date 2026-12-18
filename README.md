@@ -11,7 +11,9 @@ BD 알림봇(슬랙) 메시지 프로필 사진을 보관하는 **공개** 저�
 | `profiles/briefing-sun-yellow.png` | 아침 브리핑 메시지 프로필 (사용 중, 노란 배경) |
 | `profiles/instant-bell.png` | 상시 알림 메시지 프로필 (사용 중, 검정 배경) |
 | `profiles/briefing-sun.png` | 아침 브리핑 이전 버전 (검정 배경) |
+| `profiles/trend-compass.png` | 동향 알리미(주간) 메시지 프로필 (사용 중, 검정 배경) |
+| `profiles/trend-compass-yellow.png` | 동향 알리미 노란 배경 버전 (미사용) |
 | `profiles/app-bd.png` | 앱 아이콘 후보 (BD 말풍선) |
 | `profiles/app-ultron.png` | 앱 아이콘 후보 (울트론, 레이더) |
 
-봇 코드는 비공개 저장소 `kdt-newsletter-bot`의 `config.yaml` → `profiles`에서 이 주소를 씁니다.
+봇 코드는 비공개 저장소 `kdt-newsletter-bot`의 `config.yaml` → `profiles`, `trend_config.yaml` → `profile`에서 이 주소를 씁니다.
